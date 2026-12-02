@@ -5,7 +5,7 @@
 **Zero-dependency Solana Mainnet pre-launch security scanner** for **SPL Token-2022 extensions**, **BPF Upgradeable Program authorities**, **Solana Actions & Blinks (`actions.json`)**, and **x402 Solana Pay treasury ATA readiness**.
 
 - **Live Zero-Install Browser Scanner**: <https://zcoldwater.github.io/vibeshield-solana/>
-- **Companion Web Security Scanner**: <https://vibe-checker.appwrite.network>
+- **Companion Web Security Scanner**: <https://shipbastion.com>
 - **Official MCP Registry Integration**: `io.github.zColdWater/mcp-launch-audit` (<https://github.com/zColdWater/mcp-launch-audit>)
 - **License**: MIT (100% Open-Source Solana Public Good)
 

@@ -16,7 +16,7 @@ Examples:
   npx vibeshield-solana 2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo   # PayPal USD (SPL Token-2022)
   npx vibeshield-solana EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v   # Circle USDC (SPL Token)
   npx vibeshield-solana JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4    # Jupiter v6 BPF Program
-  npx vibeshield-solana https://omnipulse-x402.appwrite.network/v1/defi/yield-radar`);
+  npx vibeshield-solana https://api.shipbastion.com/mcp`);
   process.exit(target ? 0 : 1);
 }
 
